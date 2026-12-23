@@ -58,6 +58,14 @@ SQUARE_LORE: Dict[Tuple[int, int], Dict[str, str]] = {
             "highlighting how early American finance was built on enslaved labor."
         ),
     },
+    (2, 1): {
+        "title": "Wakan Tipi",
+        "tag": "Historical / Sacred",
+        "text": (
+            "A sacred Dakota cave (Carver's Cave) at the confluence of the Mississippi River in "
+            "Saint Paul, Minnesota—a place of ceremony, storytelling, and ancestral origin."
+        ),
+    },
     (2, 6): {
         "title": "Great Dismal Swamp",
         "tag": "Historical / Literary",
@@ -70,8 +78,8 @@ SQUARE_LORE: Dict[Tuple[int, int], Dict[str, str]] = {
         "title": "Djalia",
         "tag": "Literary",
         "text": (
-            "In Marvel's 'Black Panther' mythos (expanded by Ta-Nehisi Coates), Djalia is the collective "
-            "spiritual memory of Wakanda—a plane where ancestral stories and knowledge endure."
+            "The collective spiritual memory of Wakan Tipi—a plane where ancestral stories, "
+            "song, and knowledge endure across generations."
         ),
     },
     (2, 11): {
@@ -105,6 +113,452 @@ SQUARE_LORE: Dict[Tuple[int, int], Dict[str, str]] = {
             "Tāmaki Makaurau (Auckland), shaped by centuries of Māori stewardship, voyaging traditions, "
             "and ongoing Indigenous sovereignty across Aotearoa (New Zealand)."
         ),
+    },
+}
+
+VISUAL_CARDS: Dict[str, Dict[str, object]] = {
+    # ---------------- LEVEL 1: PHYSICAL PLANE (24 SQUARES) ----------------
+    "Become": {
+        "tier": "LEVEL 1 • CORNER ORIGIN",
+        "accent": "#d4af37",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b1d0c 60%, #050508 100%)",
+        "icon": "🧭",
+        "keywords": ["FIRST STEP", "COLLECTIVE START", "THRESHOLD"],
+        "effect": "+100 HP • Draw Fortune or Insight Card • Griot: Extra Insight on Pass",
+        "squares": "Square 1",
+    },
+    "Orlando": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0e2438 60%, #050508 100%)",
+        "icon": "☀️",
+        "keywords": ["SUNSHINE HUB", "TOURISM CORRIDOR", "GROWTH NODE"],
+        "effect": "+800 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 2",
+    },
+    "Houston": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b190f 60%, #050508 100%)",
+        "icon": "🚀",
+        "keywords": ["ENERGY CAPITAL", "SPACE CITY", "GULF GATEWAY"],
+        "effect": "+1,200 HP Base • Cosmologist: +1,000 Bonus HP • Upgradeable",
+        "squares": "Square 3",
+    },
+    "BioAgriculture": {
+        "tier": "LEVEL 1 • MID-ROW INFRASTRUCTURE",
+        "accent": "#22c55e",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0b2416 60%, #050508 100%)",
+        "icon": "🌱",
+        "keywords": ["REGENERATIVE SOIL", "URBAN HYDRO", "FOOD SOVEREIGNTY"],
+        "effect": "+1,500 HP (Standard) • +3,000 HP (The Agronomist)",
+        "squares": "Squares 4 & 16",
+    },
+    "Los Angeles": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#ef4444",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "🎬",
+        "keywords": ["MEDIA NEXUS", "URBAN STRAIN", "PACIFIC EDGE"],
+        "effect": "-500 HP Base • Alchemist: Convert Hazard • Upgradeable",
+        "squares": "Square 5",
+    },
+    "San Francisco": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#a855f7",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #1c1338 60%, #050508 100%)",
+        "icon": "🌉",
+        "keywords": ["BAY INNOVATION", "TECH CORRIDOR", "CULTURAL BRIDGE"],
+        "effect": "+1,500 HP Base • Cosmologist: +1,000 Bonus HP • Upgradeable",
+        "squares": "Square 6",
+    },
+    "Simi Valley": {
+        "tier": "LEVEL 1 • CORNER FRACTURE",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b140d 60%, #050508 100%)",
+        "icon": "⚖️",
+        "keywords": ["1992 VERDICT", "SYSTEMIC STRAIN", "RECKONING"],
+        "effect": "-25 HP/rnd (3 rnds) • Liberator: +200 HP/rnd • Draw Fortune or Insight",
+        "squares": "Square 7",
+    },
+    "MSP": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#38bdf8",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0f223d 60%, #050508 100%)",
+        "icon": "❄️",
+        "keywords": ["TWIN CITIES", "CONFLUENCE HUB", "NORTH STAR"],
+        "effect": "+1,000 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 8",
+    },
+    "Detroit": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#ef4444",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "⚙️",
+        "keywords": ["MOTOR CITY", "SOUND FOUNDRY", "INDUSTRIAL SHIFT"],
+        "effect": "-700 HP Base • Alchemist: Convert Hazard • Upgradeable",
+        "squares": "Square 9",
+    },
+    "Charter Planes": {
+        "tier": "LEVEL 1 • MID-ROW MOBILITY",
+        "accent": "#38bdf8",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #102542 60%, #050508 100%)",
+        "icon": "✈️",
+        "keywords": ["AIR BRIDGE", "FAST TRANSIT", "DIASPORA CORRIDOR"],
+        "effect": "+250 HP (Standard) • +1,500 HP (The Navigator) • Jump to Opp. Sq (10 ↔ 22)",
+        "squares": "Squares 10 & 22",
+    },
+    "Saint Louis": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241b0c 60%, #050508 100%)",
+        "icon": "🏛️",
+        "keywords": ["RIVER GATEWAY", "CROSSROADS", "MIGRATION ARCH"],
+        "effect": "+1,800 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 11",
+    },
+    "Chicago": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #1c1933 60%, #050508 100%)",
+        "icon": "🌆",
+        "keywords": ["LAKEFRONT RAIL", "CIVIC ENGINE", "GREAT MIGRATION"],
+        "effect": "+2,200 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 12",
+    },
+    "Yanga": {
+        "tier": "LEVEL 1 • CORNER SANCTUARY",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0f293d 60%, #050508 100%)",
+        "icon": "🛡️",
+        "keywords": ["1609 MAROON", "FREE SETTLEMENT", "SELF-DEFENSE"],
+        "effect": "+200 HP/rnd (2 rnds) • Griot: 3 rnds • Draw Fortune or Insight",
+        "squares": "Square 13",
+    },
+    "Atlanta": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241938 60%, #050508 100%)",
+        "icon": "🍑",
+        "keywords": ["SOUTHERN CAPITAL", "BLACK MECCA", "CULTURAL ENGINE"],
+        "effect": "+2,500 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 14",
+    },
+    "New Orleans": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#ef4444",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "🎺",
+        "keywords": ["CRESCENT CITY", "DELTA RESILIENCE", "BRASS HERITAGE"],
+        "effect": "-1,000 HP Base • Alchemist: Convert Hazard • Upgradeable",
+        "squares": "Square 15",
+    },
+    "Memphis": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0e2438 60%, #050508 100%)",
+        "icon": "🎸",
+        "keywords": ["BLUFF CITY", "RIVER CROSSING", "SOUL & BLUES"],
+        "effect": "+2,000 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 17",
+    },
+    "Pittsburgh": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#ef4444",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "🌉",
+        "keywords": ["STEEL CITY", "THREE RIVERS", "LABOR LEGACY"],
+        "effect": "-900 HP Base • Alchemist: Convert Hazard • Upgradeable",
+        "squares": "Square 18",
+    },
+    "Angola": {
+        "tier": "LEVEL 1 • CORNER CONFINEMENT",
+        "accent": "#ef4444",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #2e0f14 60%, #0d0a1a 100%)",
+        "icon": "⛓️",
+        "keywords": ["CARCERAL SITE", "DISPLACEMENT", "RESISTANCE"],
+        "effect": "-400 HP & Send to Simi Valley • Liberator: -200 HP, Stay Put",
+        "squares": "Square 19",
+    },
+    "Richmond": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #24190e 60%, #050508 100%)",
+        "icon": "📜",
+        "keywords": ["CAPITAL ARCHIVE", "MEMORY CORRIDOR", "JACKSON WARD"],
+        "effect": "+1,600 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 20",
+    },
+    "Lower Manhattan": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#ef4444",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "🏦",
+        "keywords": ["WALL STREET", "BURIAL GROUND", "FINANCE LEGACY"],
+        "effect": "-1,500 HP Base • Alchemist: Convert Hazard • Upgradeable",
+        "squares": "Square 21",
+    },
+    "Philadelphia": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0e2438 60%, #050508 100%)",
+        "icon": "🔔",
+        "keywords": ["CIVIC CRADLE", "SEVENTH WARD", "BROTHERLY HUB"],
+        "effect": "+2,800 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 23",
+    },
+    "Charleston": {
+        "tier": "LEVEL 1 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #1c1933 60%, #050508 100%)",
+        "icon": "🌊",
+        "keywords": ["LOWCOUNTRY PORT", "GULLAH GEECHEE", "ATLANTIC GATE"],
+        "effect": "+2,400 HP Base • Upgradeable up to +5,000 HP (+7,500 Architect)",
+        "squares": "Square 24",
+    },
+
+    # ---------------- LEVEL 2: SPIRITUAL PLANE (24 SQUARES) ----------------
+    "Wakan Tipi": {
+        "tier": "LEVEL 2 • CORNER ASCENSION",
+        "accent": "#d4af37",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241438 60%, #050508 100%)",
+        "icon": "🪨",
+        "keywords": ["SACRED CAVE", "DAKOTA ORIGIN", "CONFLUENCE"],
+        "effect": "+15,000 SP • Draw Basie or Paragon Card • Pass: +5,000 SP",
+        "squares": "Square 1",
+    },
+    "Liverpool": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#00d2ff",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d243b 60%, #050508 100%)",
+        "icon": "⚓",
+        "keywords": ["MERSEY PORT", "ATLANTIC RECKONING", "SOUNDWAVE"],
+        "effect": "+16,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 2",
+    },
+    "Costa Verde": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#22c55e",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0b2421 60%, #050508 100%)",
+        "icon": "🌿",
+        "keywords": ["EMERALD COAST", "LIVING BIOME", "ECOLOGICAL REST"],
+        "effect": "+22,000 SP Base • Collective SP Gain",
+        "squares": "Square 3",
+    },
+    "Energy Lotion": {
+        "tier": "LEVEL 2 • MID-ROW RESONANCE",
+        "accent": "#00d2ff",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0b2238 60%, #050508 100%)",
+        "icon": "✨",
+        "keywords": ["COLLECTIVE SURGE", "CELLULAR RESTORE", "BASIE ECHO"],
+        "effect": "+40,000 SP • All L2 Allies +10,000 SP • Agronomist: +12,000 SP & Basie Card",
+        "squares": "Squares 4 & 16",
+    },
+    "Black Brain Belt": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241438 60%, #050508 100%)",
+        "icon": "🧠",
+        "keywords": ["DESIGN NETWORK", "INTELLECTUAL HUB", "FUTURE BUILDERS"],
+        "effect": "+34,000 SP Base • Collective SP Gain",
+        "squares": "Square 5",
+    },
+    "Great Dismal Swamp": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #050508 0%, #10261b 60%, #170e2b 100%)",
+        "icon": "🌲",
+        "keywords": ["MAROON SANCTUARY", "WETLAND REFUGE", "UNBROKEN SPIRIT"],
+        "effect": "+18,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 6",
+    },
+    "Djalia": {
+        "tier": "LEVEL 2 • CORNER MEMORY",
+        "accent": "#00d2ff",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #050508 0%, #0d243b 60%, #170e2b 100%)",
+        "icon": "🌌",
+        "keywords": ["ANCESTRAL PLANE", "LIVING ARCHIVE", "DOUBLE RESONANCE"],
+        "effect": "2× SP Gains (3 rnds) • Griot: 4 rnds • Draw Basie or Paragon Card",
+        "squares": "Square 7",
+    },
+    "Montreal": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#00d2ff",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d243b 60%, #050508 100%)",
+        "icon": "🎷",
+        "keywords": ["NORTHERN JAZZ", "OSCAR PETERSON", "RESONANCE"],
+        "effect": "+24,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 8",
+    },
+    "Havana": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b180e 60%, #050508 100%)",
+        "icon": "🪘",
+        "keywords": ["CARIBBEAN PULSE", "SON & RUMBA", "SOLIDARITY"],
+        "effect": "+30,000 SP Base • Collective SP Gain",
+        "squares": "Square 9",
+    },
+    "Teleporter": {
+        "tier": "LEVEL 2 • MID-ROW QUANTUM",
+        "accent": "#a855f7",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #1e1038 60%, #0a101e 100%)",
+        "icon": "🌀",
+        "keywords": ["FOLDED SPACE", "AUCKLAND JUMP", "COSMIC SHORTCUT"],
+        "effect": "Warp Directly to Sq 24 (Maori Auckland) • Gain +60,000 SP Immediately",
+        "squares": "Squares 10 & 22",
+    },
+    "Drexciya": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#00d2ff",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #050508 0%, #062133 60%, #140c29 100%)",
+        "icon": "🌊",
+        "keywords": ["UNDERWATER MYTHOS", "DETROIT ELECTRO", "SUBMERGED FUTURE"],
+        "effect": "+36,000 SP Base • Collective SP Gain",
+        "squares": "Square 11",
+    },
+    "Lagos": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #10261b 60%, #050508 100%)",
+        "icon": "🥁",
+        "keywords": ["AFROBEAT HEART", "WEST AFRICAN HUB", "RISING METROPOLIS"],
+        "effect": "+28,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 12",
+    },
+    "Peace": {
+        "tier": "LEVEL 2 • CORNER HARMONY",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #102a38 60%, #050508 100%)",
+        "icon": "🕊️",
+        "keywords": ["STILLNESS", "COLLECTIVE CALM", "SUSTAINED LIGHT"],
+        "effect": "+8,000 SP Now • +8,000 SP/rnd (2 rnds) • Draw Basie or Paragon Card",
+        "squares": "Square 13",
+    },
+    "Beyond": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#a855f7",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #050508 0%, #1c1033 60%, #0d0a1a 100%)",
+        "icon": "🌠",
+        "keywords": ["OPEN HORIZON", "UNBOUND REALM", "ASCENT"],
+        "effect": "+40,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 14",
+    },
+    "Milky Way": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#00d2ff",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #050508 0%, #0c1f38 60%, #170e2b 100%)",
+        "icon": "🌌",
+        "keywords": ["GALACTIC STREAM", "COSMIC DRIFT", "STARFIELD"],
+        "effect": "+44,000 SP Base • Collective SP Gain",
+        "squares": "Square 15",
+    },
+    "Stankonia": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b1429 60%, #050508 100%)",
+        "icon": "🎛️",
+        "keywords": ["SOUTHERN FUTURISM", "SONIC LAB", "FREEDOM FREQUENCY"],
+        "effect": "+50,000 SP Base • Collective SP Gain",
+        "squares": "Square 17",
+    },
+    "Infinitum": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #050508 0%, #1f1733 60%, #0a101e 100%)",
+        "icon": "♾️",
+        "keywords": ["ENDLESS LOOP", "DEEP TIME", "CONTINUUM"],
+        "effect": "+32,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 18",
+    },
+    "Haiti": {
+        "tier": "LEVEL 2 • CORNER LIBERATION",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #050508 0%, #2e170d 60%, #0d0a1a 100%)",
+        "icon": "🔥",
+        "keywords": ["1804 SOVEREIGNTY", "FREEDOM BEACON", "PASSAGE TOKEN"],
+        "effect": "+2,500 SP • Gain 2 Pass Tokens (+2,500 SP Each Pass) • Draw Card",
+        "squares": "Square 19",
+    },
+    "Suriname": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#22c55e",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d241b 60%, #050508 100%)",
+        "icon": "🌴",
+        "keywords": ["MAROON HERITAGE", "RAINFOREST", "RIVER SOVEREIGNTY"],
+        "effect": "+28,000 SP Base • Architect Bonus on Even Sq (+10,000 SP)",
+        "squares": "Square 20",
+    },
+    "Kingston": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#f97316",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #24190c 60%, #050508 100%)",
+        "icon": "🔊",
+        "keywords": ["DUB & REGGAE", "SOUND SYSTEM", "ISLAND BEACON"],
+        "effect": "+38,000 SP Base • Collective SP Gain",
+        "squares": "Square 21",
+    },
+    "Robledo": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#d4af37",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #291610 60%, #170e2b 100%)",
+        "icon": "🌱",
+        "keywords": ["EARTHSEED", "PARABLE ORIGIN", "CHANGE & SHAPE"],
+        "effect": "+20,000 SP Base • Collective SP Gain",
+        "squares": "Square 23",
+    },
+    "Maori Auckland": {
+        "tier": "LEVEL 2 • STANDARD LOCATION",
+        "accent": "#00d2ff",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #050508 0%, #0c2638 60%, #1c1033 100%)",
+        "icon": "🌋",
+        "keywords": ["TĀMAKI MAKAURAU", "WAYFINDERS", "TELEPORTER ANCHOR"],
+        "effect": "+60,000 SP Base • Teleporter Destination (Sq 10/22) • Even Sq Bonus",
+        "squares": "Square 24",
     },
 }
 
@@ -157,7 +611,7 @@ def build_level_1_board() -> Dict[int, Square]:
 
 def build_level_2_board() -> Dict[int, Square]:
     return {
-        1: Square(1, "Wakanda", "Corner", 15_000),
+        1: Square(1, "Wakan Tipi", "Corner", 15_000),
         2: Square(2, "Liverpool", "Standard", 16_000),
         3: Square(3, "Costa Verde", "Standard", 22_000),
         4: Square(4, "Energy Lotion", "Mid-Row", 40_000),
@@ -591,7 +1045,7 @@ class SojournersTrailGame:
 
 
 # ============================================================
-# VISUAL BOARD RENDERER (DEFINED BEFORE UI CALLS)
+# VISUAL BOARD & CARD RENDERERS (DEFINED BEFORE UI CALLS)
 # ============================================================
 
 def render_visual_board(game: SojournersTrailGame, active_idx: int = 0):
@@ -602,73 +1056,161 @@ def render_visual_board(game: SojournersTrailGame, active_idx: int = 0):
         (20, 0, 5), (21, 0, 4), (22, 0, 3), (23, 0, 2), (24, 0, 1),
     ]
 
-    def build_grid(board: Dict[int, Square], level: int, border_col: str, token_col: str, title: str, current_idx: int) -> str:
+    active_p = game.players[active_idx] if game.players else None
+
+    def build_grid(board: Dict[int, Square], level: int, border_col: str, token_col: str, title: str, subtitle: str) -> str:
         cells = []
         for num, gx, gy in perimeter:
             sq = board[num]
+            is_active_sq = active_p is not None and active_p.level == level and active_p.pos == num
+
             tokens_html = []
             for idx, p in enumerate(game.players):
                 if p.level == level and p.pos == num:
                     label = p.archetype.replace("The ", "")[:2].upper()
-                    if idx == current_idx:
+                    if idx == active_idx:
                         style = (
-                            "display:inline-block;background:#ffffff;color:#0a101e;"
-                            "font-size:10px;font-weight:bold;padding:2px 4px;"
-                            "border-radius:50%;margin:1px;border:2px solid #ffd700;"
-                            "box-shadow:0 0 8px #ffd700, 0 0 14px #ffd700;"
+                            "display:inline-flex;align-items:center;justify-content:center;"
+                            "width:22px;height:22px;background:#ffffff;color:#0a101e;"
+                            "font-size:10px;font-weight:900;border-radius:50%;margin:1px;"
+                            "border:2px solid #ffd700;box-shadow:0 0 10px #ffd700, 0 0 18px #ffae00;"
                             "animation:pulse 1s infinite;"
                         )
                     else:
                         style = (
-                            f"display:inline-block;background:{token_col};color:#0a101e;"
-                            "font-size:9px;font-weight:bold;padding:1px 3px;"
-                            "border-radius:50%;margin:1px;opacity:0.85;"
+                            f"display:inline-flex;align-items:center;justify-content:center;"
+                            f"width:18px;height:18px;background:{token_col};color:#0a101e;"
+                            "font-size:8px;font-weight:800;border-radius:50%;margin:1px;"
+                            "border:1px solid #0a101e;opacity:0.9;"
                         )
-                    tokens_html.append(f"<span title='{p.archetype}' style='{style}'>{label}</span>")
+                    tokens_html.append(f"<span title='{p.archetype} ({p.name})' style='{style}'>{label}</span>")
 
-            bg = (
-                "#2b1d14" if (sq.sq_type == "Corner" and level == 1)
-                else "#12303c" if (sq.sq_type == "Corner" and level == 2)
-                else "#142c1d" if sq.sq_type == "Mid-Row"
-                else "#16223a"
+            if sq.sq_type == "Corner":
+                bg = "linear-gradient(135deg,#3d2616,#1e140c)" if level == 1 else "linear-gradient(135deg,#124052,#0a202a)"
+            elif sq.sq_type == "Mid-Row":
+                bg = "linear-gradient(135deg,#163826,#0e2117)"
+            elif sq.current_value < 0:
+                bg = "linear-gradient(135deg,#3b1822,#1f0c12)"
+            else:
+                bg = "linear-gradient(135deg,#1b2a4a,#10192e)"
+
+            sq_border = (
+                "2px solid #ffd700;box-shadow:inset 0 0 12px rgba(255,215,0,0.45), 0 0 12px rgba(255,215,0,0.5);"
+                if is_active_sq
+                else f"1px solid {border_col}88;"
             )
+            upg_badge = (
+                f"<span style='color:#4ade80;font-size:8px;font-weight:bold;'>★+{sq.upgrade_bonus:,}</span>"
+                if sq.upgrade_bonus
+                else ""
+            )
+            val_color = "#ff7b7b" if sq.current_value < 0 else "#9be7ff" if level == 2 else "#ffe08a"
+
             cells.append(
-                f"<div title='{sq.name}: {sq.current_value:+,}' "
+                f"<div title='{sq.name} (Sq {num}) • Base: {sq.base_value:+,} • Upgrade: +{sq.upgrade_bonus:,}' "
                 f"style='grid-column:{gx + 1};grid-row:{gy + 1};background:{bg};"
-                f"border:1px solid {border_col};border-radius:4px;padding:3px;"
-                f"display:flex;flex-direction:column;justify-content:space-between;min-height:56px;'>"
-                f"<div style='font-size:9px;color:#d4af37;font-weight:bold;'>{num} {sq.name[:8]}</div>"
-                f"<div style='font-size:9px;color:#aaa;'>{sq.current_value:+,}</div>"
-                f"<div>{''.join(tokens_html)}</div></div>"
+                f"border:{sq_border}border-radius:6px;padding:4px;"
+                f"display:flex;flex-direction:column;justify-content:space-between;min-height:66px;box-sizing:border-box;'>"
+                f"<div style='display:flex;justify-content:space-between;align-items:center;'>"
+                f"<span style='font-size:9px;color:#ffd700;font-weight:900;'>{num}</span>"
+                f"{upg_badge}</div>"
+                f"<div style='font-size:9.5px;color:#ffffff;font-weight:700;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;'>{sq.name}</div>"
+                f"<div style='font-size:9px;color:{val_color};font-weight:600;'>{sq.current_value:+,}</div>"
+                f"<div style='min-height:22px;display:flex;flex-wrap:wrap;align-items:center;'>{''.join(tokens_html)}</div>"
+                f"</div>"
             )
+
+        count_on_plane = sum(1 for p in game.players if p.level == level)
+        center_status = (
+            f"ACTIVE: {active_p.archetype}"
+            if (active_p and active_p.level == level)
+            else f"{count_on_plane} Player{'s' if count_on_plane != 1 else ''} Here"
+        )
         return (
-            f"<div style='flex:1;min-width:340px;'>"
-            f"<div style='color:{border_col};font-weight:bold;margin-bottom:6px;font-size:13px;'>{title}</div>"
-            f"<div style='display:grid;grid-template-columns:repeat(7,1fr);gap:3px;"
-            f"background:#0a101e;padding:8px;border:2px solid {border_col};border-radius:10px;'>"
+            f"<div style='flex:1;min-width:410px;'>"
+            f"<div style='display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;'>"
+            f"<span style='color:{border_col};font-weight:900;font-size:14px;letter-spacing:0.5px;'>{title}</span>"
+            f"<span style='color:#94a3b8;font-size:11px;'>{subtitle}</span></div>"
+            f"<div style='display:grid;grid-template-columns:repeat(7,1fr);gap:4px;"
+            f"background:radial-gradient(circle at center,#111d38 0%,#060b16 100%);"
+            f"padding:10px;border:2px solid {border_col};border-radius:12px;"
+            f"box-shadow:0 8px 24px rgba(0,0,0,0.45);'>"
             f"{''.join(cells)}"
-            f"<div style='grid-column:2/7;grid-row:2/7;display:flex;align-items:center;justify-content:center;"
-            f"color:{border_col};font-size:12px;font-weight:bold;opacity:0.7;text-align:center;'>"
-            f"{title}</div></div></div>"
+            f"<div style='grid-column:2/7;grid-row:2/7;display:flex;flex-direction:column;"
+            f"align-items:center;justify-content:center;padding:16px;text-align:center;"
+            f"background:rgba(10,16,30,0.6);border:1px dashed {border_col}55;border-radius:10px;'>"
+            f"<div style='color:{border_col};font-size:18px;font-weight:900;letter-spacing:1px;margin-bottom:6px;'>{title}</div>"
+            f"<div style='color:#e2e8f0;font-size:12px;margin-bottom:10px;'>Round {game.round_num} • {count_on_plane}/8 on Plane</div>"
+            f"<div style='background:{border_col}22;border:1px solid {border_col};border-radius:20px;"
+            f"padding:5px 14px;color:#ffd700;font-size:11px;font-weight:700;'>{center_status}</div>"
+            f"</div></div></div>"
         )
 
     pulse_css = """
     <style>
       @keyframes pulse {
         0% { transform: scale(1); }
-        50% { transform: scale(1.22); }
+        50% { transform: scale(1.2); }
         100% { transform: scale(1); }
       }
     </style>
     """
     html = (
         pulse_css
-        + "<div style='display:flex;gap:16px;flex-wrap:wrap;font-family:Arial,sans-serif;'>"
-        + build_grid(game.l1_board, 1, "#e68c14", "#f5b041", "LEVEL 1: PHYSICAL PLANE (HP)", active_idx)
-        + build_grid(game.l2_board, 2, "#00d2ff", "#5dade2", "LEVEL 2: SPIRITUAL PLANE (SP)", active_idx)
+        + "<div style='display:flex;gap:18px;flex-wrap:wrap;font-family:Arial,sans-serif;'>"
+        + build_grid(game.l1_board, 1, "#e68c14", "#f5b041", "LEVEL 1: PHYSICAL PLANE", "HP • Ascension at 150,000")
+        + build_grid(game.l2_board, 2, "#00d2ff", "#5dade2", "LEVEL 2: SPIRITUAL PLANE", "SP • Victory at 7,000,000")
         + "</div>"
     )
-    components.html(html, height=490, scrolling=True)
+    components.html(html, height=580, scrolling=True)
+
+
+def render_game_card(card_name: str, height: int = 340):
+    c = VISUAL_CARDS.get(card_name)
+    if not c:
+        return
+    pills = "".join(
+        f"<span style='border:1px solid {c['accent']}88;color:#ffffff;"
+        f"background:{c['accent']}1f;font-size:10px;font-weight:700;"
+        f"letter-spacing:0.8px;padding:4px 8px;border-radius:4px;margin:2px;'>{kw}</span>"
+        for kw in c["keywords"]
+    )
+    html = f"""
+    <div style="font-family:'Segoe UI',Arial,sans-serif;display:flex;justify-content:center;padding:6px;">
+      <div style="width:100%;max-width:280px;border-radius:16px;padding:3px;
+           background:linear-gradient(135deg,{c['accent']},{c['accent_alt']},#6b21a8);
+           box-shadow:0 12px 30px rgba(0,0,0,0.65);">
+        <div style="background:{c['bg']};border-radius:13px;padding:16px;
+             color:#ffffff;display:flex;flex-direction:column;justify-content:space-between;min-height:286px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;
+               border-bottom:1px solid {c['accent']}44;padding-bottom:8px;">
+            <span style="font-size:9px;font-weight:800;letter-spacing:1.1px;color:{c['accent_alt']};">
+              {c['tier']}
+            </span>
+            <span style="font-size:10px;font-weight:700;color:#cbd5e1;">{c['squares']}</span>
+          </div>
+
+          <div style="text-align:center;margin:12px 0;">
+            <div style="font-size:44px;line-height:1;margin-bottom:8px;
+                 filter:drop-shadow(0 0 12px {c['accent']}aa);">{c['icon']}</div>
+            <div style="font-size:20px;font-weight:900;letter-spacing:0.8px;text-transform:uppercase;">
+              {card_name}
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;margin-bottom:10px;">
+            {pills}
+          </div>
+
+          <div style="background:rgba(255,255,255,0.06);border-left:3px solid {c['accent_alt']};
+               padding:8px 10px;border-radius:4px;font-size:11px;font-weight:600;color:#f8fafc;text-align:center;">
+            {c['effect']}
+          </div>
+        </div>
+      </div>
+    </div>
+    """
+    components.html(html, height=height, scrolling=False)
 
 
 # ============================================================
@@ -683,8 +1225,12 @@ if "game" not in st.session_state:
     st.session_state.status = "Ready! Click **Roll Turn** to begin."
     st.session_state.outcome = None
     st.session_state.active_lore = None
+    st.session_state.active_card = None
     st.session_state.show_lore = True
     st.session_state.sim_results = None
+
+if "active_card" not in st.session_state:
+    st.session_state.active_card = None
 
 game: SojournersTrailGame = st.session_state.game
 
@@ -712,10 +1258,18 @@ def execute_turn():
     game.maybe_upgrade_square(p)
     game.check_ascension(p)
 
+    board = game.l1_board if p.level == 1 else game.l2_board
+    landed_name = board[landed_pos].name
+    if landed_name in VISUAL_CARDS:
+        st.session_state.active_card = landed_name
+    elif board[p.pos].name in VISUAL_CARDS:
+        st.session_state.active_card = board[p.pos].name
+    else:
+        st.session_state.active_card = None
+
     if st.session_state.show_lore and (p.level, landed_pos) in SQUARE_LORE:
         st.session_state.active_lore = SQUARE_LORE[(p.level, landed_pos)]
 
-    board = game.l1_board if p.level == 1 else game.l2_board
     st.session_state.status = (
         f"**{p.name} ({p.archetype})** rolled **{roll}** → "
         f"Level {p.level} • **{board[p.pos].name}** (Sq {p.pos})"
@@ -795,10 +1349,43 @@ elif st.session_state.outcome == "DEFEAT":
     if os.path.exists("griot_lament.jpg"):
         st.image("griot_lament.jpg", width=480)
 
-tab_boards, tab_players, tab_sim = st.tabs(["Visual Boards", "8 Archetypes", "20-Game Simulator"])
+if st.session_state.active_card:
+    render_game_card(st.session_state.active_card)
+
+tab_boards, tab_gallery, tab_players, tab_sim = st.tabs([
+    "Visual Boards",
+    "Card Gallery",
+    "8 Archetypes",
+    "20-Game Simulator",
+])
 
 with tab_boards:
     render_visual_board(game, st.session_state.get("turn_idx", 0))
+
+with tab_gallery:
+    st.subheader("Visual Card Gallery (All 48 Locations)")
+    view = st.radio(
+        "Filter by Plane",
+        ["All (48)", "Level 1: Physical Plane (24)", "Level 2: Spiritual Plane (24)"],
+        horizontal=True,
+    )
+
+    def render_card_grid(card_names: List[str]):
+        cols = st.columns(4)
+        for i, name in enumerate(card_names):
+            with cols[i % 4]:
+                render_game_card(name, height=340)
+
+    l1_order = [game.l1_board[n].name for n in range(1, 25)]
+    l2_order = [game.l2_board[n].name for n in range(1, 25)]
+
+    if view in ("All (48)", "Level 1: Physical Plane (24)"):
+        st.markdown("#### Level 1: Physical Plane (HP)")
+        render_card_grid(l1_order)
+
+    if view in ("All (48)", "Level 2: Spiritual Plane (24)"):
+        st.markdown("#### Level 2: Spiritual Plane (SP)")
+        render_card_grid(l2_order)
 
 with tab_players:
     cols = st.columns(4)
