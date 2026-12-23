@@ -562,6 +562,256 @@ VISUAL_CARDS: Dict[str, Dict[str, object]] = {
     },
 }
 
+EFFECT_CARDS: Dict[str, Dict[str, object]] = {
+    # ---------------- FORTUNE DECK (LEVEL 1) ----------------
+    "Mutual Aid Grant": {
+        "tier": "FORTUNE DECK • IMMEDIATE",
+        "accent": "#22c55e",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d241b 60%, #050508 100%)",
+        "icon": "🤝",
+        "keywords": ["DIRECT SUPPORT", "COMMUNITY FUND", "INSTANT BOOST"],
+        "effect": "Gain +2,500 HP Immediately",
+        "squares": "Fortune",
+    },
+    "Community Harvest": {
+        "tier": "FORTUNE DECK • GLOBAL (2 RNDS)",
+        "accent": "#22c55e",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #10261b 60%, #050508 100%)",
+        "icon": "🌾",
+        "keywords": ["SHARED YIELD", "LEVEL 1 ALLIES", "2 ROUNDS"],
+        "effect": "All L1 Players +800 HP/rnd for 2 Rounds",
+        "squares": "Fortune",
+    },
+    "Transit Delay": {
+        "tier": "FORTUNE DECK • IMMEDIATE",
+        "accent": "#ef4444",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #0d0a1a 100%)",
+        "icon": "🚧",
+        "keywords": ["BOTTLENECK", "DETOUR", "SETBACK"],
+        "effect": "Lose 600 HP Immediately",
+        "squares": "Fortune",
+    },
+    "Civic Stimulus": {
+        "tier": "FORTUNE DECK • IMMEDIATE",
+        "accent": "#d4af37",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241b0c 60%, #050508 100%)",
+        "icon": "🏛️",
+        "keywords": ["PUBLIC CAPITAL", "MAJOR SURGE", "MOMENTUM"],
+        "effect": "Gain +4,000 HP Immediately",
+        "squares": "Fortune",
+    },
+    "Grid Outage": {
+        "tier": "FORTUNE DECK • GLOBAL (2 RNDS)",
+        "accent": "#ef4444",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #050508 0%, #2b1016 60%, #170e2b 100%)",
+        "icon": "⚡",
+        "keywords": ["POWER DROP", "LEVEL 1 HAZARD", "2 ROUNDS"],
+        "effect": "All L1 Players -300 HP/rnd for 2 Rounds",
+        "squares": "Fortune",
+    },
+    "Safe Haven": {
+        "tier": "FORTUNE DECK • PERSONAL (2 RNDS)",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0e2438 60%, #050508 100%)",
+        "icon": "🏠",
+        "keywords": ["SHELTER", "RECOVERY", "2 ROUNDS"],
+        "effect": "Gain +1,000 HP/rnd for 2 Rounds",
+        "squares": "Fortune",
+    },
+
+    # ---------------- INSIGHT DECK (LEVEL 1) ----------------
+    "Structural Blueprint": {
+        "tier": "INSIGHT DECK • PERSONAL (3 RNDS)",
+        "accent": "#a855f7",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #1c1033 60%, #050508 100%)",
+        "icon": "📐",
+        "keywords": ["UPGRADE RATIO", "DESIGN EDGE", "3 ROUNDS"],
+        "effect": "+0.5 to HP Upgrade Ratio for 3 Rounds",
+        "squares": "Insight",
+    },
+    "Grounded Focus": {
+        "tier": "INSIGHT DECK • PERSONAL (3 RNDS)",
+        "accent": "#38bdf8",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0f223d 60%, #050508 100%)",
+        "icon": "🧘",
+        "keywords": ["STEADY PACE", "CLARITY", "3 ROUNDS"],
+        "effect": "Gain +600 HP/rnd for 3 Rounds",
+        "squares": "Insight",
+    },
+    "Cross-Row Synergy": {
+        "tier": "INSIGHT DECK • GLOBAL (2 RNDS)",
+        "accent": "#a855f7",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241438 60%, #050508 100%)",
+        "icon": "🔗",
+        "keywords": ["ALIGNMENT", "LEVEL 1 ALLIES", "2 ROUNDS"],
+        "effect": "All L1 Players +500 HP/rnd for 2 Rounds",
+        "squares": "Insight",
+    },
+    "Resilience Study": {
+        "tier": "INSIGHT DECK • IMMEDIATE",
+        "accent": "#d4af37",
+        "accent_alt": "#38bdf8",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241b0c 60%, #050508 100%)",
+        "icon": "📚",
+        "keywords": ["ARCHIVE", "FIELD NOTES", "INSTANT BOOST"],
+        "effect": "Gain +3,000 HP Immediately",
+        "squares": "Insight",
+    },
+    "Corner Immunity": {
+        "tier": "INSIGHT DECK • PERSONAL (2 RNDS)",
+        "accent": "#38bdf8",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d242e 60%, #050508 100%)",
+        "icon": "🛡️",
+        "keywords": ["PROTECTION", "BUFFER", "2 ROUNDS"],
+        "effect": "Gain +750 HP/rnd for 2 Rounds",
+        "squares": "Insight",
+    },
+    "Collective Foresight": {
+        "tier": "INSIGHT DECK • GLOBAL (3 RNDS)",
+        "accent": "#a855f7",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #1c1033 60%, #0d0a1a 100%)",
+        "icon": "🔭",
+        "keywords": ["LONG HORIZON", "LEVEL 1 ALLIES", "3 ROUNDS"],
+        "effect": "All L1 Players +400 HP/rnd for 3 Rounds",
+        "squares": "Insight",
+    },
+
+    # ---------------- BASIE DECK (LEVEL 2) ----------------
+    "Swing Cadence": {
+        "tier": "BASIE DECK • GLOBAL (3 RNDS)",
+        "accent": "#00d2ff",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0d243b 60%, #050508 100%)",
+        "icon": "🎷",
+        "keywords": ["COLLECTIVE SWING", "LEVEL 2 ALLIES", "3 ROUNDS"],
+        "effect": "+12,000 SP/rnd to All L2 Players for 3 Rounds",
+        "squares": "Basie",
+    },
+    "Midnight Pulse": {
+        "tier": "BASIE DECK • PERSONAL (2 RNDS)",
+        "accent": "#a855f7",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #050508 0%, #1c1033 60%, #0d0a1a 100%)",
+        "icon": "🌙",
+        "keywords": ["LATE-NIGHT GROOVE", "SOLO SURGE", "2 ROUNDS"],
+        "effect": "+18,000 SP/rnd for 2 Rounds",
+        "squares": "Basie",
+    },
+    "Ensemble Groove": {
+        "tier": "BASIE DECK • GLOBAL (4 RNDS)",
+        "accent": "#00d2ff",
+        "accent_alt": "#22c55e",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0b2421 60%, #050508 100%)",
+        "icon": "🎶",
+        "keywords": ["FULL BAND", "SUSTAINED LIFT", "4 ROUNDS"],
+        "effect": "+9,000 SP/rnd to All L2 Players for 4 Rounds",
+        "squares": "Basie",
+    },
+    "Blue Note Surge": {
+        "tier": "BASIE DECK • IMMEDIATE",
+        "accent": "#38bdf8",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0e2438 60%, #050508 100%)",
+        "icon": "🎵",
+        "keywords": ["INSTANT CHORD", "SPIRITUAL BURST", "ONE-SHOT"],
+        "effect": "Gain +30,000 SP Immediately",
+        "squares": "Basie",
+    },
+    "Call & Response": {
+        "tier": "BASIE DECK • GLOBAL (2 RNDS)",
+        "accent": "#f97316",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b180e 60%, #050508 100%)",
+        "icon": "📣",
+        "keywords": ["DIALOGUE", "LEVEL 2 ALLIES", "2 ROUNDS"],
+        "effect": "+15,000 SP/rnd to All L2 Players for 2 Rounds",
+        "squares": "Basie",
+    },
+    "Harmonic Drift": {
+        "tier": "BASIE DECK • PERSONAL (3 RNDS)",
+        "accent": "#00d2ff",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #050508 0%, #0d243b 60%, #170e2b 100%)",
+        "icon": "〰️",
+        "keywords": ["STEADY FREQUENCY", "RESONANCE", "3 ROUNDS"],
+        "effect": "+13,500 SP/rnd for 3 Rounds",
+        "squares": "Basie",
+    },
+
+    # ---------------- PARAGON DECK (LEVEL 2) ----------------
+    "Ancestral Chorus": {
+        "tier": "PARAGON DECK • GLOBAL (3 RNDS)",
+        "accent": "#d4af37",
+        "accent_alt": "#a855f7",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241438 60%, #050508 100%)",
+        "icon": "👑",
+        "keywords": ["LEGACY ECHO", "LEVEL 2 ALLIES", "3 ROUNDS"],
+        "effect": "+24,000 SP/rnd to All L2 Players for 3 Rounds",
+        "squares": "Paragon",
+    },
+    "Beacon of Grace": {
+        "tier": "PARAGON DECK • PERSONAL (3 RNDS)",
+        "accent": "#d4af37",
+        "accent_alt": "#00d2ff",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #241b0c 60%, #050508 100%)",
+        "icon": "🕯️",
+        "keywords": ["SOUL SACRIFICE", "COST DISCOUNT", "3 ROUNDS"],
+        "effect": "25% Off Soul Sacrifice Cost for 3 Rounds",
+        "squares": "Paragon",
+    },
+    "Cosmic Resonance": {
+        "tier": "PARAGON DECK • IMMEDIATE",
+        "accent": "#a855f7",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #050508 0%, #1e1038 60%, #0a101e 100%)",
+        "icon": "✨",
+        "keywords": ["MAJOR SURGE", "HIGH FREQUENCY", "ONE-SHOT"],
+        "effect": "Gain +75,000 SP Immediately",
+        "squares": "Paragon",
+    },
+    "Sovereign Light": {
+        "tier": "PARAGON DECK • GLOBAL (2 RNDS)",
+        "accent": "#f97316",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #2b180e 60%, #050508 100%)",
+        "icon": "☀️",
+        "keywords": ["RADIANCE", "LEVEL 2 ALLIES", "2 ROUNDS"],
+        "effect": "+30,000 SP/rnd to All L2 Players for 2 Rounds",
+        "squares": "Paragon",
+    },
+    "Landmark Amplifier": {
+        "tier": "PARAGON DECK • PERSONAL (3 RNDS)",
+        "accent": "#00d2ff",
+        "accent_alt": "#d4af37",
+        "bg": "linear-gradient(145deg, #0d0a1a 0%, #0c2638 60%, #1c1033 100%)",
+        "icon": "📡",
+        "keywords": ["SIGNAL BOOST", "SOLO RESONANCE", "3 ROUNDS"],
+        "effect": "+22,500 SP/rnd for 3 Rounds",
+        "squares": "Paragon",
+    },
+    "Generational Tide": {
+        "tier": "PARAGON DECK • IMMEDIATE",
+        "accent": "#d4af37",
+        "accent_alt": "#f97316",
+        "bg": "linear-gradient(145deg, #050508 0%, #24190e 60%, #170e2b 100%)",
+        "icon": "🌊",
+        "keywords": ["COLLECTIVE CREST", "MASSIVE SURGE", "ONE-SHOT"],
+        "effect": "Gain +105,000 SP Immediately",
+        "squares": "Paragon",
+    },
+}
+
 
 # ============================================================
 # GAME ENGINE CLASSES
@@ -739,6 +989,7 @@ class SojournersTrailGame:
         self.decks: Dict[str, List[Card]] = build_all_decks()
         self.discards: Dict[str, List[Card]] = {k: [] for k in self.decks}
         self.global_cards: List[Card] = []
+        self.last_drawn_card: Optional[str] = None
         self.round_num = 0
         self.players: List[Player] = [
             Player(f"Player {i + 1}", ARCHETYPES[i]) for i in range(num_players)
@@ -781,6 +1032,7 @@ class SojournersTrailGame:
         if not self.decks[deck_name]:
             return
         card = self.decks[deck_name].pop()
+        self.last_drawn_card = card.name
         if card.scope == "immediate":
             if card.hp_delta:
                 p.hp += card.hp_delta
@@ -1045,10 +1297,10 @@ class SojournersTrailGame:
 
 
 # ============================================================
-# VISUAL BOARD & CARD RENDERERS (DEFINED BEFORE UI CALLS)
+# VISUAL BOARD & CARD RENDERERS
 # ============================================================
 
-def render_visual_board(game: SojournersTrailGame, active_idx: int = 0):
+def render_visual_board(game: SojournersTrailGame, active_idx: int = 0, stacked: bool = False):
     perimeter = [
         (1, 0, 0), (2, 1, 0), (3, 2, 0), (4, 3, 0), (5, 4, 0), (6, 5, 0), (7, 6, 0),
         (8, 6, 1), (9, 6, 2), (10, 6, 3), (11, 6, 4), (12, 6, 5), (13, 6, 6),
@@ -1127,7 +1379,7 @@ def render_visual_board(game: SojournersTrailGame, active_idx: int = 0):
             else f"{count_on_plane} Player{'s' if count_on_plane != 1 else ''} Here"
         )
         return (
-            f"<div style='flex:1;min-width:410px;'>"
+            f"<div style='width:100%;box-sizing:border-box;'>"
             f"<div style='display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;'>"
             f"<span style='color:{border_col};font-weight:900;font-size:14px;letter-spacing:0.5px;'>{title}</span>"
             f"<span style='color:#94a3b8;font-size:11px;'>{subtitle}</span></div>"
@@ -1153,20 +1405,35 @@ def render_visual_board(game: SojournersTrailGame, active_idx: int = 0):
         50% { transform: scale(1.2); }
         100% { transform: scale(1); }
       }
+      body { margin: 0; padding: 4px; background: transparent; overflow: hidden; }
     </style>
     """
-    html = (
+    html_l1 = (
         pulse_css
-        + "<div style='display:flex;gap:18px;flex-wrap:wrap;font-family:Arial,sans-serif;'>"
+        + "<div style='font-family:Arial,sans-serif;'>"
         + build_grid(game.l1_board, 1, "#e68c14", "#f5b041", "LEVEL 1: PHYSICAL PLANE", "HP • Ascension at 150,000")
+        + "</div>"
+    )
+    html_l2 = (
+        pulse_css
+        + "<div style='font-family:Arial,sans-serif;'>"
         + build_grid(game.l2_board, 2, "#00d2ff", "#5dade2", "LEVEL 2: SPIRITUAL PLANE", "SP • Victory at 7,000,000")
         + "</div>"
     )
-    components.html(html, height=580, scrolling=True)
+
+    if stacked:
+        components.html(html_l1, height=540, scrolling=False)
+        components.html(html_l2, height=540, scrolling=False)
+    else:
+        col1, col2 = st.columns(2)
+        with col1:
+            components.html(html_l1, height=540, scrolling=False)
+        with col2:
+            components.html(html_l2, height=540, scrolling=False)
 
 
 def render_game_card(card_name: str, height: int = 340):
-    c = VISUAL_CARDS.get(card_name)
+    c = VISUAL_CARDS.get(card_name) or EFFECT_CARDS.get(card_name)
     if not c:
         return
     pills = "".join(
@@ -1226,11 +1493,14 @@ if "game" not in st.session_state:
     st.session_state.outcome = None
     st.session_state.active_lore = None
     st.session_state.active_card = None
+    st.session_state.last_drawn_effect = None
     st.session_state.show_lore = True
     st.session_state.sim_results = None
 
 if "active_card" not in st.session_state:
     st.session_state.active_card = None
+if "last_drawn_effect" not in st.session_state:
+    st.session_state.last_drawn_effect = None
 
 game: SojournersTrailGame = st.session_state.game
 
@@ -1251,6 +1521,7 @@ def execute_turn():
     if st.session_state.outcome:
         return
     p = game.players[st.session_state.turn_idx]
+    game.last_drawn_card = None
     game.phase_1_upkeep(p)
     roll = game.move_player(p)
     landed_pos = p.pos
@@ -1266,6 +1537,8 @@ def execute_turn():
         st.session_state.active_card = board[p.pos].name
     else:
         st.session_state.active_card = None
+
+    st.session_state.last_drawn_effect = game.last_drawn_card
 
     if st.session_state.show_lore and (p.level, landed_pos) in SQUARE_LORE:
         st.session_state.active_lore = SQUARE_LORE[(p.level, landed_pos)]
@@ -1349,8 +1622,14 @@ elif st.session_state.outcome == "DEFEAT":
     if os.path.exists("griot_lament.jpg"):
         st.image("griot_lament.jpg", width=480)
 
-if st.session_state.active_card:
-    render_game_card(st.session_state.active_card)
+if st.session_state.active_card or st.session_state.last_drawn_effect:
+    cc1, cc2 = st.columns(2)
+    with cc1:
+        if st.session_state.active_card:
+            render_game_card(st.session_state.active_card)
+    with cc2:
+        if st.session_state.last_drawn_effect:
+            render_game_card(st.session_state.last_drawn_effect)
 
 tab_boards, tab_gallery, tab_players, tab_sim = st.tabs([
     "Visual Boards",
@@ -1360,13 +1639,20 @@ tab_boards, tab_gallery, tab_players, tab_sim = st.tabs([
 ])
 
 with tab_boards:
-    render_visual_board(game, st.session_state.get("turn_idx", 0))
+    stacked_view = st.toggle("Stack Boards Vertically (Best for Laptops & Tablets)", value=False)
+    render_visual_board(game, st.session_state.get("turn_idx", 0), stacked=stacked_view)
 
 with tab_gallery:
-    st.subheader("Visual Card Gallery (All 48 Locations)")
+    st.subheader("Visual Card Gallery (All 72 Cards)")
     view = st.radio(
-        "Filter by Plane",
-        ["All (48)", "Level 1: Physical Plane (24)", "Level 2: Spiritual Plane (24)"],
+        "Filter Gallery",
+        [
+            "All (72)",
+            "Level 1 Locations (24)",
+            "Level 2 Locations (24)",
+            "Fortune & Insight Effects (12)",
+            "Basie & Paragon Effects (12)",
+        ],
         horizontal=True,
     )
 
@@ -1378,14 +1664,24 @@ with tab_gallery:
 
     l1_order = [game.l1_board[n].name for n in range(1, 25)]
     l2_order = [game.l2_board[n].name for n in range(1, 25)]
+    l1_effects = [k for k, v in EFFECT_CARDS.items() if v["squares"] in ("Fortune", "Insight")]
+    l2_effects = [k for k, v in EFFECT_CARDS.items() if v["squares"] in ("Basie", "Paragon")]
 
-    if view in ("All (48)", "Level 1: Physical Plane (24)"):
-        st.markdown("#### Level 1: Physical Plane (HP)")
+    if view in ("All (72)", "Level 1 Locations (24)"):
+        st.markdown("#### Level 1: Physical Plane Locations (HP)")
         render_card_grid(l1_order)
 
-    if view in ("All (48)", "Level 2: Spiritual Plane (24)"):
-        st.markdown("#### Level 2: Spiritual Plane (SP)")
+    if view in ("All (72)", "Level 2 Locations (24)"):
+        st.markdown("#### Level 2: Spiritual Plane Locations (SP)")
         render_card_grid(l2_order)
+
+    if view in ("All (72)", "Fortune & Insight Effects (12)"):
+        st.markdown("#### Level 1 Effect Decks: Fortune & Insight")
+        render_card_grid(l1_effects)
+
+    if view in ("All (72)", "Basie & Paragon Effects (12)"):
+        st.markdown("#### Level 2 Effect Decks: Basie & Paragon")
+        render_card_grid(l2_effects)
 
 with tab_players:
     cols = st.columns(4)
